@@ -2,3 +2,4 @@ langgraph
 langgraph-prebuilt
 langchain-core
 langchain-anthropic>=1.9.1
+httpx
