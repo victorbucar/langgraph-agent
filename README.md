@@ -21,7 +21,7 @@ Open the Studio link it prints, pick the `agent` graph and try `Multiply 3 by 2,
 
 ## Deploy
 
-In LangSmith, go to Deployments, New Deployment, Import from GitHub, pick this repo and use `langgraph.json` as the config file. Add `ANTHROPIC_API_KEY` as a secret environment variable, and `GITHUB_TOKEN` too if you want the agent to read private repos.
+In LangSmith, go to Agent Server, New Deployment, Import from GitHub, pick this repo and use `langgraph.json` as the config file. Add `ANTHROPIC_API_KEY` as a secret environment variable, and `GITHUB_TOKEN` too if you want the agent to read private repos.
 
 ## Call the deployed agent
 
